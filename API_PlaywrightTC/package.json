@@ -1,0 +1,20 @@
+{
+  "name": "restful-booker-playwright-api",
+  "version": "1.0.0",
+  "description": "Playwright API automation framework for Restful-Booker",
+  "scripts": {
+    "test": "playwright test",
+    "test:auth": "playwright test tests/TC001",
+    "test:booking": "playwright test tests/TC002 tests/TC003 tests/TC004 tests/TC005 tests/TC006 tests/TC007",
+    "test:ping": "playwright test tests/TC008",
+    "test:undocumented": "playwright test tests/TC009",
+    "test:report": "playwright show-report",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^25.9.1",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.4.5"
+  }
+}

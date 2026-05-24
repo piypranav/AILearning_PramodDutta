@@ -1,0 +1,17 @@
+# Node dependencies
+node_modules/
+
+# Playwright browser binaries and test artifacts
+playwright-report/
+test-results/
+.playwright/
+
+# TypeScript build output
+dist/
+
+# Environment files with credentials
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
