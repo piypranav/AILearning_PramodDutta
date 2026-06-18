@@ -1,0 +1,20 @@
+{
+  "name": "restful-booker-api-tests",
+  "version": "1.0.0",
+  "description": "Playwright API tests for Restful Booker — https://restful-booker.herokuapp.com",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright show-report",
+    "test:health": "playwright test 01_HealthCheck",
+    "test:auth": "playwright test 02_Auth",
+    "test:get": "playwright test 03_GetBookings",
+    "test:create": "playwright test 04_CreateBooking",
+    "test:update": "playwright test 05_UpdateBooking",
+    "test:delete": "playwright test 06_DeleteBooking"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0"
+  },
+  "author": "Piyush Pranav",
+  "license": "MIT"
+}
